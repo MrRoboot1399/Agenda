@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Agenda de Contactos</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+    }
+    h2 {
+      text-align: center;
+    }
+    .formulario {
+      margin-bottom: 20px;
+    }
+    input {
+      display: block;
+      margin: 8px 0;
+      padding: 6px;
+      width: 250px;
+    }
+    button {
+      margin-right: 5px;
+      padding: 6px 12px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+    }
+    th, td {
+      border: 1px solid #ccc;
+      padding: 8px;
+      text-align: center;
+    }
+    th {
+      background-color: #f2f2f2;
+    }
+  </style>
+</head>
+<body>
+  <h2>📒 Agenda de Contactos</h2>
+
+  <div class="formulario">
+    <label>Identificación:</label>
+    <input type="text" id="identificacion">
+
+    <label>Nombre:</label>
+    <input type="text" id="nombre">
+
+    <label>Apellido:</label>
+    <input type="text" id="apellido">
+
+    <label>Correo:</label>
+    <input type="email" id="correo">
+
+    <label>Celular:</label>
+    <input type="text" id="celular">
+
+    <button id="btnAgregar">Agregar</button>
+    <button id="btnConsultar">Consultar</button>
+    <button id="btnActualizar">Actualizar</button>
+    <button id="btnEliminar">Eliminar</button>
+  </div>
+
+  <h3>Lista de Contactos</h3>
+  <table>
+    <thead>
+      <tr>
+        <th>Identificación</th>
+        <th>Nombre</th>
+        <th>Apellido</th>
+        <th>Correo</th>
+        <th>Celular</th>
+      </tr>
+    </thead>
+    <tbody id="tablaContactos"></tbody>
+  </table>
+
+  <!-- Importamos main.js -->
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
